@@ -3,17 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
     "start": "next start",
+    "postinstall": "node scripts/prepare-swc.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "latest",
+    "@next/swc-wasm-nodejs": "16.3.1",
     "@react-three/drei": "^10.7.8",
     "@react-three/fiber": "^9.7.0",
-    "next": "latest",
+    "next": "16.3.1",
     "react": "latest",
     "react-dom": "latest",
     "three": "^0.185.1"
